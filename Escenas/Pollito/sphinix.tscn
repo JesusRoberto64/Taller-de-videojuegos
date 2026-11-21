@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://nhmqg5fd5335"]
+
+[ext_resource type="Script" uid="uid://ws5id50a0rb5" path="res://Escenas/Pollito/Logica/sphinix.gd" id="1_r571s"]
+[ext_resource type="Texture2D" uid="uid://bya7c4jky6ljv" path="res://Recursos/Sanson/estrella_metalica.png" id="2_a3pxw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xqbf5"]
+radius = 158.0
+
+[node name="Sphinix" type="Node2D" unique_id=2126662900]
+script = ExtResource("1_r571s")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1082540073]
+texture = ExtResource("2_a3pxw")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=684260052]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1426491343]
+shape = SubResource("CircleShape2D_xqbf5")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
