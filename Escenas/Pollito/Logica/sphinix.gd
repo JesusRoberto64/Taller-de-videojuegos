@@ -19,4 +19,7 @@ func _process(delta: float) -> void:
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	if body is CharacterBody2D:
 		player = body
-		
+
+func _on_area_2d_body_exited(body: Node2D) -> void:
+	if player == body:
+		player = null
