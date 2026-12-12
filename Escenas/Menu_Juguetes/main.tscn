@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://cfblpbc740usc"]
+
+[ext_resource type="Shader" uid="uid://do0ha76moqfmb" path="res://Escenas/Menu_Juguetes/main.gdshader" id="1_bawn2"]
+[ext_resource type="Texture2D" uid="uid://bo7g711b7me41" path="res://Recursos/Menus/menu_tiles.png" id="1_va7nx"]
+[ext_resource type="Texture2D" uid="uid://clikd4cfdeft" path="res://Recursos/Menus/buttons_sign.png" id="2_bawn2"]
+
+[sub_resource type="Gradient" id="Gradient_va7nx"]
+colors = PackedColorArray(0.28235295, 0.29803923, 0.30980393, 0.28235295, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_a4esa"]
+gradient = SubResource("Gradient_va7nx")
+fill_from = Vector2(1, 0.96875)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_va7nx"]
+shader = ExtResource("1_bawn2")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_va7nx"]
+bg_color = Color(0.6, 0.6, 0.6, 0.2784314)
+
+[node name="Main" type="Node2D" unique_id=329560458]
+
+[node name="Control" type="Control" parent="." unique_id=51936141]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 320.0
+offset_bottom = 180.0
+
+[node name="Bg2" type="ColorRect" parent="Control" unique_id=1236848957]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.85882354, 0.85882354, 0.89411765, 1)
+
+[node name="Bg" type="TextureRect" parent="Control" unique_id=2121196619]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_a4esa")
+
+[node name="ColorRect" type="ColorRect" parent="Control" unique_id=1871898135]
+material = SubResource("ShaderMaterial_va7nx")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="Control" unique_id=2043276065]
+visible = false
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_va7nx")
+
+[node name="Panel2" type="Panel" parent="Control" unique_id=1202250608]
+visible = false
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="MenuTiles" type="Sprite2D" parent="." unique_id=2068488466]
+visible = false
+position = Vector2(63, 99)
+texture = ExtResource("1_va7nx")
+
+[node name="ButtonsSign" type="Sprite2D" parent="." unique_id=1522921777]
+visible = false
+position = Vector2(272, 172)
+texture = ExtResource("2_bawn2")
