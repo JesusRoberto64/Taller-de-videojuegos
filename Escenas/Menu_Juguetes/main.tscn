@@ -49,20 +49,21 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_top = 16.0
+offset_bottom = -16.0
 grow_horizontal = 2
 grow_vertical = 2
 
 [node name="Panel" type="Panel" parent="Control" unique_id=2043276065]
-visible = false
 custom_minimum_size = Vector2(0, 16)
 layout_mode = 1
 anchors_preset = 10
 anchor_right = 1.0
 grow_horizontal = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_va7nx")
+metadata/_edit_lock_ = true
 
 [node name="Panel2" type="Panel" parent="Control" unique_id=1202250608]
-visible = false
 custom_minimum_size = Vector2(0, 16)
 layout_mode = 1
 anchors_preset = 12
@@ -71,13 +72,12 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 0
+metadata/_edit_lock_ = true
 
 [node name="MenuTiles" type="Sprite2D" parent="." unique_id=2068488466]
-visible = false
-position = Vector2(63, 99)
+position = Vector2(360, 96)
 texture = ExtResource("1_va7nx")
 
 [node name="ButtonsSign" type="Sprite2D" parent="." unique_id=1522921777]
-visible = false
 position = Vector2(272, 172)
 texture = ExtResource("2_bawn2")
