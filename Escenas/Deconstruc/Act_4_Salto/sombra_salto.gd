@@ -7,7 +7,7 @@ func _ready() -> void:
 	if jumper != null:
 		init_pos_y = jumper.position.y
 
-func _process(delta: float) -> void:
+func _process(_delta: float) -> void:
 	if jumper == null: return
 	var cur_pos = (init_pos_y - jumper.position.y) * 0.5
 	scale = Vector2(1.0, 1.0) * max(0.15, (1.0 - (min(cur_pos, 100.0)*0.01)))

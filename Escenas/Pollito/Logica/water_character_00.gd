@@ -3,7 +3,7 @@ extends CharacterBody2D
 var gravity = 18.0
 @onready var objectInteraction = $water_bodyInteraction
 
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	velocity.y += gravity
 
 func interaction(_object):
