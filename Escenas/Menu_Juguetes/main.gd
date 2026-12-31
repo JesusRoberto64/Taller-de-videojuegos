@@ -10,7 +10,7 @@ var TOYS : Dictionary = {
 	"Salto Pulido:Un salto pulido" :
 		"res://Escenas/Deconstruc/Act_4_Salto/main.tscn",
 	"Caja de Arena:Para experimentar interacciones" :
-		"res://Escenas/Colectaton/main_top.tscn"
+		"res://Escenas/Pollito/main.tscn"
 }
 var toys_labels : Array
 var cur_toy : int = 0

@@ -12,7 +12,8 @@
 [ext_resource type="Texture2D" uid="uid://lowgwrvqd3wj" path="res://Recursos/Menus/menu_bracket_anim_00.png" id="6_miicu"]
 
 [sub_resource type="Gradient" id="Gradient_va7nx"]
-colors = PackedColorArray(0.28235295, 0.29803923, 0.30980393, 0.28235295, 1, 1, 1, 0)
+colors = PackedColorArray(0.28235295, 0.29803923, 0.30980393, 0.3647059, 1, 1, 1, 0)
+metadata/_snap_enabled = true
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_a4esa"]
 gradient = SubResource("Gradient_va7nx")
@@ -20,34 +21,34 @@ fill_from = Vector2(1, 0.96875)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_va7nx"]
 shader = ExtResource("1_c8nf6")
-shader_parameter/filter = 1.0
+shader_parameter/filter = 0.0
 shader_parameter/radius = 0.15
-shader_parameter/speed = 2.0
+shader_parameter/speed = 10.0
 shader_parameter/direction = Vector2(1, 1)
-shader_parameter/shape_size = 32.0
-shader_parameter/gap = 8.0
-shader_parameter/alpha = 0.8
-shader_parameter/snap = false
-shader_parameter/morph = true
+shader_parameter/shape_size = 24.0
+shader_parameter/gap = 6.0
+shader_parameter/alpha = 0.10000000149012
+shader_parameter/snap = true
+shader_parameter/morph = false
 shader_parameter/morph_speed = 0.2
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_c8nf6"]
 shader = ExtResource("1_c8nf6")
-shader_parameter/filter = 0.5
+shader_parameter/filter = 0.0
 shader_parameter/radius = 0.15
 shader_parameter/speed = 0.0
-shader_parameter/direction = Vector2(1, 1)
-shader_parameter/shape_size = 32.0
-shader_parameter/gap = 8.0
-shader_parameter/alpha = 0.8
+shader_parameter/direction = Vector2(1, -1)
+shader_parameter/shape_size = 24.0
+shader_parameter/gap = 6.0
+shader_parameter/alpha = 0.10000000149012
 shader_parameter/snap = true
-shader_parameter/morph = true
+shader_parameter/morph = false
 shader_parameter/morph_speed = 0.2
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_va7nx"]
-bg_color = Color(0.6, 0.6, 0.6, 0.2784314)
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rfj2r"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xmn51"]
+bg_color = Color(0.28235295, 0.29803923, 0.30980393, 1)
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_ult7v"]
 shader = ExtResource("2_xmn51")
@@ -108,6 +109,108 @@ animations = [{
 "speed": 5.0
 }]
 
+[sub_resource type="Animation" id="Animation_rfj2r"]
+resource_name = "Fade"
+length = 0.5
+loop_mode = 2
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate:r")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.09833333, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate:g")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 0.64705884, -0.09833333, 0.058823526, 0, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:modulate:b")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.09833333, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:modulate:a")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0, 0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0, 1, -0.09833333, 0, 0, 0),
+"times": PackedFloat32Array(0, 0.5)
+}
+
+[sub_resource type="Animation" id="Animation_dvvvb"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate:r")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:modulate:g")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:modulate:b")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/3/type = "bezier"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath(".:modulate:a")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(1, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fkitb"]
+_data = {
+&"Fade": SubResource("Animation_rfj2r"),
+&"RESET": SubResource("Animation_dvvvb")
+}
+
 [node name="Main" type="Node2D" unique_id=329560458]
 script = ExtResource("1_rfj2r")
 
@@ -141,7 +244,6 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = 24.0
 offset_bottom = -16.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -152,7 +254,6 @@ layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = 24.0
 offset_bottom = -16.0
 grow_horizontal = 2
 grow_vertical = 2
@@ -164,7 +265,7 @@ anchors_preset = 10
 anchor_right = 1.0
 offset_bottom = 24.0
 grow_horizontal = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_va7nx")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_rfj2r")
 
 [node name="Label" type="Label" parent="Control/Title" unique_id=1847185821]
 layout_mode = 1
@@ -204,7 +305,7 @@ text = "sdff"
 visible = false
 material = SubResource("ShaderMaterial_ult7v")
 layout_mode = 0
-offset_top = 16.0
+offset_top = 24.0
 offset_right = 320.0
 offset_bottom = 164.0
 texture = ExtResource("3_c8nf6")
@@ -258,9 +359,13 @@ frame = 4
 position = Vector2(50, 42)
 sprite_frames = SubResource("SpriteFrames_xqbf5")
 autoplay = "default"
-frame_progress = 0.8351886
+frame_progress = 0.71522635
 centered = false
 offset = Vector2(-6, -6)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Buttons/selector" unique_id=243821002]
+libraries/ = SubResource("AnimationLibrary_fkitb")
+autoplay = &"Fade"
 
 [node name="MenuTiles" type="Sprite2D" parent="." unique_id=2068488466]
 visible = false
